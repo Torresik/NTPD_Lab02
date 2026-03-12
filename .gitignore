@@ -1,0 +1,11 @@
+# Środowisko wirtualne
+.venv/
+venv/
+
+# Pliki i bazy danych MLflow
+mlruns/
+mlflow.db
+
+# Pliki tymczasowe Pythona
+__pycache__/
+*.pyc
